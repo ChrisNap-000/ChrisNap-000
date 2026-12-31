@@ -1,4 +1,4 @@
-# Hi, I'm Chris Napoli 👋
+# Hi, I'm Chris Napoli
 
 **Analytics professional who builds AI agents and teaches AI in Business.**
 
