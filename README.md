@@ -4,7 +4,7 @@
 
 I'm a Reporting Analyst at LevelUP Human Capital Services and an Adjunct Professor at Saint Joseph's University, where I teach *AI in Business*. I use Claude Code to develop agents, automate workflows and put AI governance into practice, backed by a full BI stack: SQL, Python, Snowflake, Alteryx, Power BI and Tableau.
 
-📍 Bethlehem, PA &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/christopher-napoli) &nbsp;|&nbsp; [Tableau Public](https://public.tableau.com/app/profile/chris6692)
+📍 Bethlehem, PA &nbsp;|&nbsp; [Interactive resume](https://napoli-resume.vercel.app) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/christopher-napoli) &nbsp;|&nbsp; [Tableau Public](https://public.tableau.com/app/profile/chris6692)
 
 ## Featured projects
 
