@@ -13,10 +13,9 @@ I'm a Reporting Analyst at LevelUP Human Capital Services and an Adjunct Profess
 | **[Personal Finance Dashboard](https://github.com/ChrisNap-000/finance-dashboard-demo)**<br>[Live demo](https://finance-dashboard-demo-amber.vercel.app) | AI-assisted finance app with an AI chat that answers questions about bank and investment data using read-only SQL. Also reports cash flow, budget, net worth and returns. The demo runs on sample data. | Claude Code, Next.js, TypeScript, Supabase (Postgres), Plaid, Claude API |
 | **[Lacrosse Stats Tracker](https://github.com/ChrisNap-000/WomenPaupackLaxStatTracking)**<br>[Live app](https://paupacklaxstattracking.streamlit.app) (choose "View Demo") | Multi-season team and player analytics for a high school lacrosse program. Real player data stays behind a staff login. | Python, Streamlit, Plotly, Google Sheets |
 | **[Data Quality App](https://github.com/ChrisNap-000/DataQualityApp)**<br>[Live app](https://dataqualityapp.streamlit.app) | Upload any CSV or Excel file to check missing values, outliers, skew and correlation before modeling. | Python, Streamlit |
-| **Healthcare Dashboard**<br>[Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/HealthcareDashboard_17350662419860/SummaryView) | Analyzes patient demographics and diagnostics to find ways to improve hospital operations. | Tableau |
 | **Organic Foods Survey Dashboard**<br>[Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/OrganicsSurveyDashboard/Summary) | Tracks consumer sentiment toward organic foods using cleaned survey data. | Tableau |
 
-**More work:** [Visual resume](https://public.tableau.com/app/profile/chris6692/viz/NapoliResume/NapoliResume) (Tableau) and [Heart disease risk model](https://github.com/ChrisNap-000/heart-disease-risk-model) (machine learning in Python, graduate project)
+**More work:** [Heart disease risk model](https://github.com/ChrisNap-000/heart-disease-risk-model) (machine learning in Python, graduate project)
 
 ## Experience
 
