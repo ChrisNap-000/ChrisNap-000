@@ -42,4 +42,4 @@ I'm a Reporting Analyst at LevelUP Human Capital Services and an Adjunct Profess
 - **B.S., Business Administration**, Business Intelligence & Analytics major, Saint Joseph's University, May 2024 (3.69 GPA)
 - **Claude Code 101** (Claude Academy), issued by Anthropic, Aug 2026
 - **LinkedIn Learning:** Applied Machine Learning: Foundations (Jan 2026), Applied Machine Learning: Algorithms (Nov 2025), Advanced SQL for Query Tuning and Performance Optimization (Oct 2025)
-- **Microsoft Certified:** Azure Data Fundamentals
+- **Microsoft Certified:** Azure Data Fundamentals, Jun 2023
