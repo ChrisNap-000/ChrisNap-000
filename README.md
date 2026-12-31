@@ -1,69 +1,43 @@
-<h1 align="center">Christopher Napoli</h1>
+# Hi, I'm Chris Napoli 👋
 
-<p align="center">
-Bethlehem, PA &nbsp;|&nbsp; <a href="https://www.linkedin.com/in/christopher-napoli">LinkedIn</a> &nbsp;|&nbsp; <a href="https://public.tableau.com/app/profile/chris6692">Tableau Public</a>
-</p>
+**BI & analytics professional who turns messy data into decision-ready dashboards and apps.**
 
-## Summary
+I'm a Reporting Analyst at LevelUP Human Capital Services and an Adjunct Professor at Saint Joseph's University, where I teach *AI in Business*. I work across Power BI, Tableau, SQL, Python and Alteryx, and I use Claude Code to automate workflows.
 
-Business Intelligence & Analytics professional with a Master's degree and hands-on experience migrating enterprise reporting from Tableau to Power BI, building governance frameworks, and applying AI tooling (Claude Code) to automate workflows. Skilled across the full BI stack (SQL, Python, Alteryx, Power BI, Tableau), with a track record of translating messy data into decision-ready dashboards.
+📍 Bethlehem, PA &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/christopher-napoli) &nbsp;|&nbsp; [Tableau Public](https://public.tableau.com/app/profile/chris6692)
+
+## Featured projects
+
+| Project | What it does | Built with |
+|---|---|---|
+| **[Personal Finance Dashboard](https://github.com/ChrisNap-000/finance-dashboard-demo)**<br>[Live demo](https://finance-dashboard-demo-amber.vercel.app) | Turns bank and investment data into cash flow, budget, net worth and return reports. The demo runs on sample data. | Next.js, TypeScript, Supabase (Postgres), Plaid, Claude API |
+| **[Lacrosse Stats Tracker](https://github.com/ChrisNap-000/WomenPaupackLaxStatTracking)**<br>[Live app](https://paupacklaxstattracking.streamlit.app) (choose "View Demo") | Multi-season team and player analytics for a high school lacrosse program. Real player data stays behind a staff login. | Python, Streamlit, Plotly, Google Sheets |
+| **[Data Quality App](https://github.com/ChrisNap-000/DataQualityApp)**<br>[Live app](https://dataqualityapp.streamlit.app) | Upload any CSV or Excel file to check missing values, outliers, skew and correlation before modeling. | Python, Streamlit |
+| **Healthcare Dashboard**<br>[Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/HealthcareDashboard_17350662419860/SummaryView) | Analyzes patient demographics and diagnostics to find ways to improve hospital operations. | Tableau |
+| **Organic Foods Survey Dashboard**<br>[Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/OrganicsSurveyDashboard/Summary) | Tracks consumer sentiment toward organic foods using cleaned survey data. | Tableau |
+
+**More work:** [Visual resume](https://public.tableau.com/app/profile/chris6692/viz/NapoliResume/NapoliResume) (Tableau) and [Heart disease risk modeling](https://github.com/ChrisNap-000/ProjectHawk2025--1) (Python, graduate project)
 
 ## Experience
 
-### LevelUP Human Capital Services, New York, NY
-***Reporting Analyst*** | April 2025 – Present
-
-- Built an AI agent-review system with Claude Code (subagents and skills) that evaluates proposed AI agents on usability, data sensitivity, scalability, and maintainability, then approves, rejects, or escalates each proposal to human review
-- Led the migration of **20 reports** from Tableau to Power BI, optimizing custom SQL queries to reduce refresh time by **7%**
-- Implemented Power BI gateways and row-level security across **5 departments**, improving data governance and cutting unauthorized data exposure incidents
-
-### Saint Joseph's University, Philadelphia, PA
-***Adjunct Professor*** | August 2026 – Present
-
-- Teach AI in Business, an undergraduate course on decision support systems and business analytics, covering data-driven decision making and information systems fundamentals
-- Cover practical AI use cases, adoption strategy, and organizational implications of AI tools in industry through dedicated lecture content and case studies
-- Guide students through hands-on Tableau and Excel projects while managing full course logistics (syllabus design, lecture planning, and exam scheduling) for a class of **35 students**
-
-### Resilient Food Systems Infrastructure Program, Philadelphia, PA
-***Tableau Analyst, Graduate Assistant*** | August 2024 – April 2025
-
-- Developed a Tableau dashboard to track grant funds supporting the organic food supply chain
-- Cleaned and standardized public datasets in Alteryx, reducing manual prep time by **80%** and improving data reliability for grant reporting
-- Cleaned and assessed survey data to track consumer sentiment toward organic foods, building a Tableau dashboard to visualize the results ([Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/OrganicsSurveyDashboard/Summary))
-
-### HSO (Microsoft Dynamics & Power Platform consultancy), New York, NY
-***Data Analyst Intern*** | May 2023 – September 2024
-
-- Extracted metadata from in-development client reports using Python, then built a parameterized Power BI data dictionary report that could be applied to any data project across the company
-- Migrated a client database to Azure Synapse using SQL Server Management Studio with zero downtime
-- Built demo Power BI reports for client pitches, directly contributing to signed client engagements
-
-### Makeover Monday, Philadelphia, PA
-***Data Wrangling & Visualization Administrator*** | August 2023 – May 2024
-
-- Trained **100** business students per semester on Tableau and Alteryx through a student-run peer education program
-- Designed hands-on curriculum for constructing clear, decision-ready data visualizations
-- Delivered in-class presentations on visualization best practices to **5** course sections per semester
-
-## Personal Projects
-
-- **Personal Finance Dashboard** ([GitHub](https://github.com/ChrisNap-000/finance-dashboard-demo) | [Live demo](https://finance-dashboard-demo-amber.vercel.app)): Cash flow, budget, net worth, and investment reporting on sample data. Built with Next.js, TypeScript, Supabase, and Plaid
-- **Paupack Women's Lacrosse Stat Tracking** ([GitHub](https://github.com/ChrisNap-000/WomenPaupackLaxStatTracking) | [Live app](https://paupacklaxstattracking.streamlit.app)): Dashboard tracking game and player statistics for women's lacrosse. Choose "View Demo" to explore it with test data
-- **Data Quality App** ([GitHub](https://github.com/ChrisNap-000/DataQualityApp) | [Live app](https://dataqualityapp.streamlit.app)): Upload any CSV or Excel file to check missing values, outliers, distributions, and correlations
-- **Visual Resume Dashboard** ([Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/NapoliResume/NapoliResume)): Interactive dashboard showcasing qualifications and experience through data visualization
-- **Healthcare Demographics & Diagnostics Dashboard** ([Tableau Public](https://public.tableau.com/app/profile/chris6692/viz/HealthcareDashboard_17350662419860/SummaryView)): Analysis of patient demographics to identify opportunities to improve hospital operations
-- **Heart Disease Risk Prediction Model** ([GitHub](https://github.com/ChrisNap-000/ProjectHawk2025--1)): Machine learning model to predict heart disease risk from patient data
-
-## Education
-
-**Saint Joseph's University**, Philadelphia, PA
-- Master of Science, Business Intelligence & Analytics | May 2025 | GPA: 4.00
-- Bachelor of Science, Business Administration (Major: Business Intelligence & Analytics) | May 2024 | GPA: 3.69
+| Role | Highlights |
+|---|---|
+| **Reporting Analyst**<br>LevelUP Human Capital Services<br>Apr 2025 – Present | Led the migration of **20 reports** from Tableau to Power BI and cut refresh time by **7%** with SQL tuning. Set up gateways and row-level security across **5 departments**. Built a Claude Code system that reviews proposed AI agents and escalates to a person when needed. |
+| **Adjunct Professor**<br>Saint Joseph's University<br>Aug 2026 – Present | Teach *AI in Business* to **35 students**, covering decision support systems, practical AI use cases and adoption strategy, with hands-on Tableau and Excel projects. |
+| **Tableau Analyst, Graduate Assistant**<br>Resilient Food Systems Infrastructure Program<br>Aug 2024 – Apr 2025 | Built a dashboard tracking grant funds for the organic food supply chain. Cut manual data prep time by **80%** with Alteryx. |
+| **Data Analyst Intern**<br>HSO<br>May 2023 – Sep 2024 | Built a reusable Power BI data dictionary from metadata extracted with Python. Migrated a client database to Azure Synapse with **zero downtime**. Built demo reports that contributed to signed client engagements. |
+| **Data Wrangling & Visualization Administrator**<br>Makeover Monday<br>Aug 2023 – May 2024 | Trained **100 business students** per semester in Tableau and Alteryx, and presented on visualization best practices to **5 course sections** per semester. |
 
 ## Skills
 
-- **BI & Visualization:** Tableau, Power BI
-- **Data & Programming:** SQL, Python, Alteryx, Access, GitHub Actions, Snowflake
-- **AI Tools:** Claude Code, AI agent development, prompt engineering
-- **Productivity:** Excel, PowerPoint, Word
-- **Professional:** Public speaking, presentation design, team leadership, time management
+- **BI and visualization:** Power BI, Tableau, Excel
+- **Data:** SQL, Python, Alteryx, Snowflake, Azure Synapse, Access
+- **Apps and automation:** Streamlit, Supabase, GitHub Actions
+- **AI:** Claude Code, agent development, prompt engineering
+- **Communication:** teaching, public speaking, presentation design, team leadership
+
+## Education and certification
+
+- **M.S., Business Intelligence & Analytics**, Saint Joseph's University, May 2025 (4.00 GPA)
+- **B.S., Business Administration**, Business Intelligence & Analytics major, Saint Joseph's University, May 2024 (3.69 GPA)
+- **Microsoft Certified:** Azure Data Fundamentals
